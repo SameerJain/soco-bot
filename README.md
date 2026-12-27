@@ -15,6 +15,13 @@ Add it to `news.json` in [the website's repo](https://github.com/SameerJain/soco
 
 Every story the bot posts is saved in `posted.json` on the `bot-state` branch, with its picture and the text shown under the headline. Both sites read that file, so don't rename it or the branch.
 
+## Deadline reminders for the e-board
+Every morning the bot also checks when each event's room, food permit, flyer and SEAS bulletin email are due. It posts in the e-board's channel 3 days before and again on the day.
+
+- To turn it on, make a webhook in that channel and save it as a repository secret named `BOARD_WEBHOOK_URL`. Without it, nothing is posted.
+- Event dates are in `EVENTS` in `settings.py`. Change a date and its deadlines move with it.
+- `python board_reminders.py --dry-run` prints every deadline still to come. Running the workflow by hand prints them too, and never posts them.
+
 ## Changing things
 - Outlets, keywords, and how often it posts: `settings.py`
 - Time of day: the `cron` line in `.github/workflows/soco.yml` (UTC)

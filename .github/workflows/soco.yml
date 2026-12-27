@@ -43,3 +43,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add posted.json
           git diff --cached --quiet || (git commit -m "SoCo Bot: record posted story" && git push)
+      - name: Remind the e-board
+        if: ${{ !cancelled() }}  # a news problem shouldn't cost them a deadline
+        run: python board_reminders.py ${{ github.event_name != 'schedule' && '--dry-run' || '' }}
+        env:
+          BOARD_WEBHOOK_URL: ${{ secrets.BOARD_WEBHOOK_URL }}

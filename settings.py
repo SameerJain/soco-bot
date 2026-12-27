@@ -36,5 +36,17 @@ HAND_PICKED_URL = "https://ubsoco.com/news.json"  # our own picks, shared with t
 HAND_PICKED_DAYS = 30             # older picks stay on the website and never go to Discord
 BUZZ_CHECK = 25                   # how many top stories get a Hacker News + cross-outlet popularity check
 
+# Club events, for the reminders in the e-board's Discord: (date, name, needs a food permit).
+# Fresh food like pizza needs a permit. Packaged food doesn't.
+EVENTS = [
+    ("2027-02-03", "First meeting and Tech Hot Topics", True),
+    ("2027-02-17", "Resumes and Sundaes", False),
+    ("2027-03-03", "Change My Mind", False),
+    ("2027-03-31", "Guest talk: AI and Society at UB", True),
+    ("2027-04-14", "Movie night: The Social Dilemma", False),
+    ("2027-04-28", "End of semester Jeopardy", True),
+]
+REMIND_DAYS = (3, 0)              # how many days before a deadline to remind the e-board
+
 STATE_FILE = Path(__file__).with_name("posted.json")  # history of what's been posted
 UA = "SoCoBot/1.0 (Discord news bot; +https://github.com/SameerJain/soco-bot)"
