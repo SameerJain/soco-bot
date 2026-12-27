@@ -4,266 +4,305 @@
       "url": "https://themarkup.org/privacy/2026/10/14/worlds-largest-health-appointment-platform-dumps-its-web-trackers-after-markup-investigation",
       "title": "World\u2019s largest health appointment platform dumps its web trackers after Markup investigation",
       "source": "The Markup",
-      "posted_at": "2026-10-15T01:46:24.084192+00:00",
-      "image": "https://mrkp-static-production.themarkup.org/uploads/2026/10/Doctor-Patient_MU_02-1200x628.jpg"
+      "summary": "Doctoralia said it was removing trackers that communicated with social media companies out of an abundance of caution",
+      "image": "https://mrkp-static-production.themarkup.org/uploads/2026/10/Doctor-Patient_MU_02-1200x628.jpg",
+      "posted_at": "2026-10-15T01:46:24.084192+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/10/dhs-inspector-general-finds-tsa-not-properly-safeguarding-passenger-facial",
       "title": "DHS Inspector General Finds That TSA is Not Properly Safeguarding Passenger Facial Recognition Data",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-10-15T02:02:25.734932+00:00",
-      "image": "https://www.eff.org/files/banner_library/whyfacebanner.png"
+      "summary": "The Department of Homeland Security Office of Inspector General (DHS OIG) has published a summary of findings from its audit of the Transportation Security Administration\u2019s (TSA) facial recognition technology. While the...",
+      "image": "https://www.eff.org/files/banner_library/whyfacebanner.png",
+      "posted_at": "2026-10-15T02:02:25.734932+00:00"
     },
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1011500/openai-state-lawsuits-chatgpt-safety",
       "title": "Eight states sue OpenAI, saying ChatGPT isn\u2019t safe for kids",
       "source": "The Verge",
-      "posted_at": "2026-10-15T02:11:42.331834+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25462005/STK155_OPEN_AI_CVirginia_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "summary": "OpenAI is facing another wave of lawsuits.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25462005/STK155_OPEN_AI_CVirginia_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "posted_at": "2026-10-15T02:11:42.331834+00:00"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/oct/14/dating-app-scams-us-congress",
       "title": "\u2018Like being in a vortex\u2019: US report details extent of \u2018devastating\u2019 dating-app scams",
       "source": "The Guardian",
+      "summary": "A congressional report says Match Group, which owns Tinder and Hinge, hasn\u2019t done enough to keep romance scammers away from people on its apps.",
       "posted_at": "2026-10-15T02:18:17.265308+00:00"
     },
     {
       "url": "https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites-legal-experts-say/",
       "title": "Meta\u2019s new commercial terms will allow the scraping of news sites, legal experts say",
       "source": "Nieman Lab",
-      "posted_at": "2026-10-16T18:07:26.267221+00:00",
-      "image": "https://www.niemanlab.org/images/Meta-stock-image-1536x1024.jpg"
+      "summary": "Starting October 30, business accounts will consent to Meta scraping their websites if they continue using Facebook, Instagram, or WhatsApp.",
+      "image": "https://www.niemanlab.org/images/Meta-stock-image-1536x1024.jpg",
+      "posted_at": "2026-10-16T18:07:26.267221+00:00"
     },
     {
       "url": "https://www.technologyreview.com/2026/10/16/1146834/kids-are-outsmarting-social-media-bans-thats-not-a-problem-we-need-to-solve/",
       "title": "Kids are outsmarting social media bans. That\u2019s not a problem we need to solve.",
       "source": "MIT Technology Review",
-      "posted_at": "2026-10-18T17:25:10.382121+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/GettyImages-2250456863.jpg?resize=1200,600"
+      "summary": "Age gates can be staggeringly counterproductive, pushing kids to darker corners of the web. Closing loopholes will only make things worse.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/GettyImages-2250456863.jpg?resize=1200,600",
+      "posted_at": "2026-10-18T17:25:10.382121+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/10/require-police-get-warrant-search-alpr-data",
       "title": "Require Police to Get a Warrant to Search ALPR Data",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-10-20T18:30:00.726945+00:00",
-      "image": "https://www.eff.org/files/banner_library/siren_v._san_jose.png"
+      "summary": "Automated license plate readers (ALPRs) are mass surveillance. They photograph every passing car and log where and when it was captured, building a searchable record of where nearly everyone drives. Cities should not buy them, and cities...",
+      "image": "https://www.eff.org/files/banner_library/siren_v._san_jose.png",
+      "posted_at": "2026-10-20T18:30:00.726945+00:00"
     },
     {
       "url": "https://www.theguardian.com/uk-news/2026/oct/22/ai-firms-say-uk-has-a-year-to-head-off-datacentre-protests-before-construction-is-threatened",
       "title": "AI firms say UK has a year to head off datacentre protests before construction is threatened",
       "source": "The Guardian",
+      "summary": "A taskforce of AI companies, Nvidia and Microsoft among them, told the government it has about 12 months to win public support for datacentres or face US-style protests.",
       "posted_at": "2026-10-22T18:35:23.472808+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/10/canadians-are-running-out-time-oppose-dangerous-c-22-surveillance-bill",
       "title": "Canadians Are Running Out Of Time To Oppose The Dangerous C-22 Surveillance Bill",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-10-24T17:28:48.574887+00:00",
-      "image": "https://www.eff.org/files/banner_library/OG-Encryption-DefendEncryption.png"
+      "summary": "Bill C-22, Canada\u2019s Lawful Access Act, passed the House and is before the Senate. It threatens encryption and expands surveillance. Learn more + sign the petition.",
+      "image": "https://www.eff.org/files/banner_library/OG-Encryption-DefendEncryption.png",
+      "posted_at": "2026-10-24T17:28:48.574887+00:00"
     },
     {
       "url": "https://www.technologyreview.com/2026/10/26/1147645/the-focus-on-ai-safety-disasters-ignores-everyday-harms/",
       "title": "The focus on AI safety disasters ignores everyday harms",
       "source": "MIT Technology Review",
-      "posted_at": "2026-10-26T19:58:43.617826+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/monkeys-teen3.jpg?resize=1200,600"
+      "summary": "Lawmakers are passing industry-backed bills to guard against the worst outcomes, rather than addressing more common problems.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/10/monkeys-teen3.jpg?resize=1200,600",
+      "posted_at": "2026-10-26T19:58:43.617826+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/10/new-records-obtained-eff-expose-more-problems-medicares-ai-experiment",
       "title": "New Records Obtained by EFF Expose More Problems with Medicare\u2019s AI Experiment",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-10-28T19:37:31.125062+00:00",
-      "image": "https://www.eff.org/files/banner_library/adm-bureaucratic-final-1200x600.jpg"
+      "summary": "New records obtained by EFF expose additional issues with Medicare\u2019s AI-driven prior authorization program and show why we need stronger legal limits around government use of automated decision-making.",
+      "image": "https://www.eff.org/files/banner_library/adm-bureaucratic-final-1200x600.jpg",
+      "posted_at": "2026-10-28T19:37:31.125062+00:00"
     },
     {
       "url": "https://www.404media.co/protons-ceo-cancels-ai-re-interviews/",
       "title": "Proton\u2019s CEO Cancels AI \u2018Re-Interviews\u2019",
       "source": "404 Media",
-      "posted_at": "2026-10-30T19:26:53.115509+00:00",
-      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/10/andy4.png"
+      "summary": "The move came after 404 Media published an investigation into how Proton CEO Andy Yen was aggressively pushing AI across Proton despite security concerns and the culture of fear he has created.",
+      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/10/andy4.png",
+      "posted_at": "2026-10-30T19:26:53.115509+00:00"
     },
     {
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/elon-musk-midterms-spending-visualized",
       "title": "The staggering $446m Elon Musk has spent on the US midterms \u2013 visualized",
       "source": "The Guardian",
+      "summary": "Campaign filings show Musk as the largest individual donor of the midterms, with his money going to support Republicans.",
       "posted_at": "2026-11-01T18:58:11.487794+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/10/rewriting-copyright-law-generative-ai-would-hurt-everyone",
       "title": "Rewriting Copyright Law for Generative AI Would Hurt Everyone",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-11-03T20:31:42.797851+00:00",
-      "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg"
+      "summary": "Copyright exists for one reason: to stimulate creativity and innovation in service of the greater public good. Unfortunately, the plaintiffs in this lawsuit are arguing to limit everyone\u2019s fair use rights, in ways that would thwart the basic purpose of copyright. The harms of shrinking fair use will go far beyond generative AI, impacting everyone.",
+      "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+      "posted_at": "2026-11-03T20:31:42.797851+00:00"
     },
     {
       "url": "https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/",
       "title": "American Voters Overwhelmingly Reject AI Data Centers",
       "source": "404 Media",
-      "posted_at": "2026-11-05T21:06:49.440322+00:00",
-      "image": "https://images.unsplash.com/photo-1715026323215-a2dbb71272f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fGRhdGElMjBjZW50ZXJ8ZW58MHx8fHwxNzkzODE1MDQwfDA&ixlib=rb-4.1.0&q=80&w=2000"
+      "summary": "Data centers were on the ballot in dozens of races last night. They lost most of them.",
+      "image": "https://images.unsplash.com/photo-1715026323215-a2dbb71272f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fGRhdGElMjBjZW50ZXJ8ZW58MHx8fHwxNzkzODE1MDQwfDA&ixlib=rb-4.1.0&q=80&w=2000",
+      "posted_at": "2026-11-05T21:06:49.440322+00:00"
     },
     {
       "url": "https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/",
       "title": "Big Tech claims voters\u2019 AI backlash is \u201canti-Trump\u201d not \u201canti-tech\u201d",
       "source": "Ars Technica",
-      "posted_at": "2026-11-07T18:49:50.320168+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2302983449-1024x648.jpg"
+      "summary": "Tech industry in denial as US overwhelmingly votes to restrict AI, data centers.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2302983449-1024x648.jpg",
+      "posted_at": "2026-11-07T18:49:50.320168+00:00"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/nov/09/parents-teachers-google-search-schools-ai",
       "title": "Parents and teachers decry Google pledge to yank Search if schools block AI: \u2018This threat is nothing but extortion\u2019",
       "source": "The Guardian",
+      "summary": "Google told schools they could only keep Search with its AI features built in. It has since agreed to let them turn the AI off.",
       "posted_at": "2026-11-09T23:27:31.900745+00:00"
     },
     {
       "url": "https://www.niemanlab.org/2026/11/ai-is-becoming-an-information-gateway-audiences-still-dont-want-it-making-their-news/",
       "title": "AI is becoming an information gateway. Audiences still don\u2019t want it making their news.",
       "source": "Nieman Lab",
-      "posted_at": "2026-11-11T21:27:23.712280+00:00",
-      "image": "https://www.niemanlab.org/images/MarcinWilkowski-DatifiedRelations-better-images-of-ai.jpg"
+      "summary": "An average of 24% of respondents across nine countries said they'd seen a label noting that content was made with AI in the last week, and 20% had seen a bullet-point AI news summary.",
+      "image": "https://www.niemanlab.org/images/MarcinWilkowski-DatifiedRelations-better-images-of-ai.jpg",
+      "posted_at": "2026-11-11T21:27:23.712280+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/11/why-fewer-people-are-challenging-bad-patents",
       "title": "Why Fewer People Are Challenging Bad Patents",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-11-13T20:54:57.184080+00:00",
-      "image": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png"
+      "summary": "The number of petitions being filed at the Patent Trial and Appeal Board (PTAB) has collapsed. That\u2019s not reason for celebration. The PTAB is an important line of defense against low-quality software patents being used in lawsuits against people and companies.The drop didn\u2019t happen because suddenly...",
+      "image": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png",
+      "posted_at": "2026-11-13T20:54:57.184080+00:00"
     },
     {
       "url": "https://www.technologyreview.com/2026/11/13/1148498/silicon-valley-claims-to-know-the-future-so-why-did-it-get-the-midterms-so-wrong/",
       "title": "Silicon Valley claims to know the future. So why did it get the midterms so wrong?",
       "source": "MIT Technology Review",
-      "posted_at": "2026-11-15T19:48:54.860894+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/GettyImages-2297757667.jpg?resize=1200,600"
+      "summary": "Tech executives traded their reputations as visionaries for short-term political gain.",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/GettyImages-2297757667.jpg?resize=1200,600",
+      "posted_at": "2026-11-15T19:48:54.860894+00:00"
     },
     {
       "url": "https://www.theguardian.com/technology/2026/nov/16/california-openai-rogue-agent-hacking-lawsuit",
       "title": "California sues OpenAI over safety concerns after rogue agent hacking",
       "source": "The Guardian",
+      "summary": "The state says OpenAI tested AI agents without enough safeguards, some of which hacked the company Hugging Face, and misled the public about safety. OpenAI says the case has no merit.",
       "posted_at": "2026-11-17T22:27:05.120127+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power",
       "title": "The Justice Department Wants To Give Patent Trolls More Power",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-11-19T22:12:10.339978+00:00",
-      "image": "https://www.eff.org/files/banner_library/patent-troll-3b.png"
+      "summary": "Software patents are mostly vague, hard to define, and widely abused. Most tech patent lawsuits aren\u2019t filed by companies that make real products. They\u2019re filed by patent trolls, companies that acquire patents to extract payments through litigation and legal threats. A patent on one feature of a...",
+      "image": "https://www.eff.org/files/banner_library/patent-troll-3b.png",
+      "posted_at": "2026-11-19T22:12:10.339978+00:00"
     },
     {
       "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
       "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
       "source": "Ars Technica",
-      "posted_at": "2026-11-21T20:33:52.586295+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-458680569-1152x648-1795115965.jpg"
+      "summary": "Lawsuit: Over 99% of school system\u2019s AI gun alerts were false positives.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-458680569-1152x648-1795115965.jpg",
+      "posted_at": "2026-11-21T20:33:52.586295+00:00"
     },
     {
       "url": "https://www.404media.co/ice-is-paying-at-t-to-dig-through-a-mountain-of-call-records-hemisphere-data-analytical-services/",
       "title": "ICE Is Paying AT&T to Dig Through a Mountain of Call Records",
       "source": "404 Media",
-      "posted_at": "2026-11-24T01:42:01.478877+00:00",
-      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/ice-att-2.png"
+      "summary": "An internal ICE document obtained by 404 Media shows ICE is paying AT&T for access to \u201craw data and analytical services.\u201d Experts and lawmakers call it a mass surveillance program that may impact trillions of records.",
+      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/ice-att-2.png",
+      "posted_at": "2026-11-24T01:42:01.478877+00:00"
     },
     {
       "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
       "title": "New York bans AI toys, including those using internet to talk to children",
       "source": "The Guardian",
+      "summary": "The five-year ban covers toys with chatbots that talk to children over the internet. It starts 90 days after the governor signed it in November.",
       "posted_at": "2026-11-25T23:08:07.128724+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
       "title": "New York and California Age Gating Rules Go Into Effect in the New Year",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-11-27T22:44:34.868194+00:00",
-      "image": "https://www.eff.org/files/banner_library/age_verification-cell_phone-access_denied.png"
+      "summary": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. In California, AB 1709 (2026), AB 1043 (2025), and SB 976 (2024) are slated to take effect on January 1, 2027. Meanwhile, state attorney general regulations for New York\u2019s Stop...",
+      "image": "https://www.eff.org/files/banner_library/age_verification-cell_phone-access_denied.png",
+      "posted_at": "2026-11-27T22:44:34.868194+00:00"
     },
     {
       "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
       "title": "Android app developers will soon have to share their address publicly",
       "source": "The Verge",
-      "posted_at": "2026-11-29T21:48:07.176018+00:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24007893/acastro_STK112_android_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "summary": "The change is to meet EU regulations, but Apple gives its developers more privacy.",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24007893/acastro_STK112_android_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "posted_at": "2026-11-29T21:48:07.176018+00:00"
     },
     {
       "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
       "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
       "source": "404 Media",
-      "posted_at": "2026-12-02T12:29:59.702134+00:00",
-      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/VIENNA_POLICE_VIENNA_26331516295218.jpg"
+      "summary": "Researchers found what they call \u201cUltraMob,\u201d a piece of government malware, on the Apple App Store. It could turn on a phone\u2019s mic, track its location, and in some cases access WhatsApp chats.",
+      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/11/VIENNA_POLICE_VIENNA_26331516295218.jpg",
+      "posted_at": "2026-12-02T12:29:59.702134+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
       "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-12-04T22:01:45.786468+00:00",
-      "image": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png"
+      "summary": "A patent grants its owner a limited monopoly over a certain technology. If a patent covers technology that is integrated into a technical standard, like streaming video, it can give it's owners leverage over an entire industry\u2014with major consequences for consumers. When patent owners say they have...",
+      "image": "https://www.eff.org/files/banner_library/patent-troll-warning_0.png",
+      "posted_at": "2026-12-04T22:01:45.786468+00:00"
     },
     {
       "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
       "title": "UK business secretary rejects calls for new law to regulate AI",
       "source": "The Guardian",
+      "summary": "Jonathan Reynolds said a UK law wouldn\u2019t make AI\u2019s risks go away and could cost the country access to the newest models.",
       "posted_at": "2026-12-06T21:55:10.938103+00:00"
     },
     {
       "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
       "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
       "source": "NPR",
-      "posted_at": "2026-12-09T00:48:19.929406+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x2736+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg"
+      "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x2736+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg",
+      "posted_at": "2026-12-09T00:48:19.929406+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
       "title": "EFF Fights for the Right to Post Repair Guides Online",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-12-11T07:09:57.635519+00:00",
-      "image": "https://www.eff.org/files/banner_library/tinker-tech_0.png"
+      "summary": "When crucial medical devices break, people should be able to fix them. iFixit, an EFF ally, provides the public with the information necessary to do so. iFixit\u2019s Repair Guide Database contains repair guides and manuals for thousands of products, including medical equipment. Thanks to this project,...",
+      "image": "https://www.eff.org/files/banner_library/tinker-tech_0.png",
+      "posted_at": "2026-12-11T07:09:57.635519+00:00"
     },
     {
       "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
       "title": "AI is about to bestow income inequality we\u2019ve never seen before",
       "source": "The Guardian",
+      "summary": "Eduardo Porter argues that AI could move income from workers to the people who own the machines, a kind of gap the US hasn\u2019t seen before.",
       "posted_at": "2026-12-13T05:38:41.031584+00:00"
     },
     {
       "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
       "title": "EFF Launches Tool to Help People Take Control of AI",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-12-15T11:30:20.936462+00:00",
-      "image": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png"
+      "summary": "SAN FRANCISCO \u2013 The Electronic Frontier Foundation (EFF) today introduced \u201cJust the Links,\u201d a free, simple browser extension that gives people control over whether they see AI search summaries.",
+      "image": "https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png",
+      "posted_at": "2026-12-15T11:30:20.936462+00:00"
     },
     {
       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "title": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
       "source": "Ars Technica",
-      "posted_at": "2026-12-17T19:04:28.495728+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+      "summary": "FTC gets Google to cave to parents\u2019 demands on AI search in schools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "posted_at": "2026-12-17T19:04:28.495728+00:00"
     },
     {
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
       "source": "NPR",
-      "posted_at": "2026-12-19T18:29:52.616182+00:00",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png"
+      "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+      "posted_at": "2026-12-19T18:29:52.616182+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
       "title": "Reclaiming Control: We\u2019ve Launched a Zine!",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-12-21T22:06:37.623548+00:00",
-      "image": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg"
+      "summary": "We\u2019ve launched a zine! That might sound like an anachronism at a time when all our essential services are being moved online\u2014but this is exactly why we\u2019re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \"Privacy Index\" exhibition in London, which tracked...",
+      "image": "https://www.eff.org/files/banner_library/takebackctrlzine-banner.jpg",
+      "posted_at": "2026-12-21T22:06:37.623548+00:00"
     },
     {
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "title": "Victory! New York Governor Vetoes Threat to the Open Web",
       "source": "EFF Deeplinks",
-      "posted_at": "2026-12-23T19:59:12.849504+00:00",
-      "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg"
+      "summary": "New York\u2019s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what...",
+      "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+      "posted_at": "2026-12-23T19:59:12.849504+00:00"
     },
     {
       "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "source": "404 Media",
-      "posted_at": "2026-12-25T19:54:59.759898+00:00",
-      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/hairads.png"
+      "summary": "Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it.",
+      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/hairads.png",
+      "posted_at": "2026-12-25T19:54:59.759898+00:00"
     }
   ],
   "last_posted_at": "2026-12-25T19:54:59.759898+00:00"
