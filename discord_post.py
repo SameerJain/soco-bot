@@ -6,6 +6,7 @@ from pictures import image
 
 
 def post(webhook, c):
+    """Send the story, and return the link to the picture it went out with."""
     entry = c["entry"]
     fields = [{"name": "Source", "value": c["source"], "inline": True}]
     if c["outlets"]:
@@ -24,3 +25,4 @@ def post(webhook, c):
         embed["image"] = {"url": picture}
     payload = {"username": "SoCo Bot", "embeds": [embed]}
     requests.post(webhook, json=payload, timeout=20).raise_for_status()
+    return picture

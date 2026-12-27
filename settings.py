@@ -32,6 +32,8 @@ SKIP = r"(podcast|^the download|newsletter|\bdeals?\b|\bsale\b|\breview\b|hands-
 
 POST_EVERY = timedelta(hours=36)  # daily runs + 36h = every other day, with 12h slack for late runs
 MAX_AGE_DAYS = 7                  # ignore stories older than this
+HAND_PICKED_URL = "https://ubsoco.com/news.json"  # our own picks, shared with the website
+HAND_PICKED_DAYS = 30             # older picks stay on the website and never go to Discord
 BUZZ_CHECK = 25                   # how many top stories get a Hacker News + cross-outlet popularity check
 
 STATE_FILE = Path(__file__).with_name("posted.json")  # history of what's been posted

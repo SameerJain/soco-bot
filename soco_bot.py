@@ -9,6 +9,7 @@ The code is split up by job:
   settings.py      outlets, keywords, and how often to post (start here to customize)
   feeds.py         reading RSS feeds
   ranking.py       scoring stories and picking the best one
+  hand_picked.py   stories the club added to its website, which go first
   pictures.py      finding a picture for the post
   discord_post.py  building and sending the Discord message
 """
@@ -19,6 +20,7 @@ from datetime import datetime, timezone
 
 from discord_post import post
 from feeds import clean
+from hand_picked import hand_picked
 from pictures import image, logo
 from ranking import pick
 from settings import POST_EVERY, STATE_FILE
@@ -35,7 +37,7 @@ def main():
         print(f"Not due yet (last post {last}).")
         return
 
-    candidates = pick(state, now)
+    candidates = hand_picked(state, now) or pick(state, now)
     if not candidates:
         sys.exit("No candidate stories found.")
     if dry_run:
@@ -48,10 +50,10 @@ def main():
         return
 
     source, entry = candidates[0]["source"], candidates[0]["entry"]
-    post(os.environ["DISCORD_WEBHOOK_URL"], candidates[0])
+    picture = post(os.environ["DISCORD_WEBHOOK_URL"], candidates[0])
     state["last_posted_at"] = now.isoformat()
     state["posted"] = (state["posted"] + [{"url": entry.link, "title": clean(entry.title), "source": source,
-                                           "posted_at": now.isoformat()}])[-500:]
+                                           "image": picture, "posted_at": now.isoformat()}])[-500:]
     STATE_FILE.write_text(json.dumps(state, indent=2) + "\n")
     print(f"Posted: [{source}] {clean(entry.title)}")
 
