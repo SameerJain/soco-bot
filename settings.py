@@ -8,7 +8,7 @@ from pathlib import Path
 SOURCES = [
     ("The Markup",            "https://themarkup.org/feeds/rss.xml",                    1.5, True),
     ("Rest of World",         "https://restofworld.org/feed/latest/",                   1.4, True),
-    ("Tech Policy Press",     "https://www.techpolicy.press/feed/",                     1.3, True),
+    ("Tech Policy Press",     "https://www.techpolicy.press/rss/feed.xml",             1.3, True),
     ("MIT Technology Review", "https://www.technologyreview.com/feed/",                 1.3, False),
     ("Nieman Lab",            "https://www.niemanlab.org/feed/",                        1.2, True),
     ("EFF Deeplinks",         "https://www.eff.org/rss/updates.xml",                    1.2, True),

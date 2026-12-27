@@ -1,7 +1,9 @@
 """python -m unittest"""
 import unittest
 from datetime import datetime, timezone
+from unittest.mock import patch
 
+from discord_post import post
 from feeds import published
 from hand_picked import choose
 from pictures import feed_image
@@ -28,6 +30,20 @@ class HandPicked(unittest.TestCase):
         entry = choose([story("https://a.com/x", "2026-12-26", image="src/news_src/x.jpg")], {"posted": []}, NOW)[0]["entry"]
         self.assertEqual(feed_image(entry), "https://ubsoco.com/src/news_src/x.jpg")
         self.assertEqual(published(entry).date().isoformat(), "2026-12-26")
+
+    @patch("discord_post.requests.post")
+    def test_the_text_and_picture_sent_to_discord_are_what_gets_saved(self, send):
+        pick = choose([story("https://a.com/x", "2026-12-26", summary="<p>What it says.</p> <a>Continue reading...</a>", image="https://a.com/x.jpg")], {"posted": []}, NOW)[0]
+        self.assertEqual(post("https://hook", pick), {"summary": "What it says.", "image": "https://a.com/x.jpg"})
+        self.assertEqual(send.call_args.kwargs["json"]["embeds"][0]["description"], "What it says.")
+
+    @patch("pictures.requests.get")
+    @patch("discord_post.requests.post")
+    def test_a_story_with_no_text_or_picture_uses_the_ones_on_its_page(self, send, page):
+        page.return_value.text = """<meta property="og:image" content="/x.jpg"><meta name="twitter:image" content="https://a.com/x.jpg?a=1&amp;b=2">
+            <meta content="It's what the page says." property="og:description">"""
+        pick = choose([story("https://a.com/x", "2026-12-26")], {"posted": []}, NOW)[0]
+        self.assertEqual(post("https://hook", pick), {"summary": "It's what the page says.", "image": "https://a.com/x.jpg?a=1&b=2"})
 
 
 if __name__ == "__main__":

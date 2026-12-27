@@ -19,6 +19,7 @@ def clean(text, limit=None):
     """Strip HTML tags and extra whitespace, and shorten to `limit` characters at a word boundary."""
     text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
     text = re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r" *(Continue reading\.\.\.|\[…\])$", "", text)  # The Guardian and The Verge end with these
     if limit and len(text) > limit:
         text = text[: limit - 1].rsplit(" ", 1)[0] + "…"
     return text

@@ -2,11 +2,11 @@
 import requests
 
 from feeds import clean, published
-from pictures import image
+from pictures import image, page_meta
 
 
 def post(webhook, c):
-    """Send the story, and return the link to the picture it went out with."""
+    """Send the story, and return the text and picture it went out with."""
     entry = c["entry"]
     fields = [{"name": "Source", "value": c["source"], "inline": True}]
     if c["outlets"]:
@@ -14,7 +14,7 @@ def post(webhook, c):
     embed = {
         "title": clean(entry.title, 256),
         "url": entry.link,
-        "description": clean(entry.get("summary"), 350),
+        "description": clean(entry.get("summary") or page_meta(entry.link, "og:description|description"), 350),
         "fields": fields,
         "color": 0xD53EA3,  # SoCo logo pink
         "footer": {"text": "SoCo Bot • society × computing"},
@@ -25,4 +25,4 @@ def post(webhook, c):
         embed["image"] = {"url": picture}
     payload = {"username": "SoCo Bot", "embeds": [embed]}
     requests.post(webhook, json=payload, timeout=20).raise_for_status()
-    return picture
+    return {"summary": embed["description"], "image": picture}

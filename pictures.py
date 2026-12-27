@@ -31,17 +31,21 @@ def feed_image(entry):
 
 
 def page_image(url):
-    """The preview image the article page declares for link previews (og:image / twitter:image)."""
+    return page_meta(url, "og:image|og:image:url|twitter:image", "https?://.+?")
+
+
+def page_meta(url, names, content=".+?"):
+    """What the article page says about itself for link previews, like its og:image or og:description."""
     try:
         page = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=20).text
     except Exception as e:
-        print(f"Couldn't load {url} for an image: {e}", file=sys.stderr)
+        print(f"Couldn't load {url} for its preview: {e}", file=sys.stderr)
         return None
     for tag in re.findall(r"<meta\b[^>]*>", page, re.I):
-        if re.search(r"(property|name)=[\"'](og:image|og:image:url|twitter:image)[\"']", tag, re.I):
-            m = re.search(r"content=[\"'](https?://[^\"']+)", tag, re.I)
+        if re.search(rf"(property|name)=[\"']({names})[\"']", tag, re.I):
+            m = re.search(rf"content=([\"'])({content})\1", tag, re.I | re.S)
             if m:
-                return html.unescape(m.group(1))
+                return html.unescape(m.group(2))
     return None
 
 

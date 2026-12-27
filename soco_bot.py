@@ -50,10 +50,10 @@ def main():
         return
 
     source, entry = candidates[0]["source"], candidates[0]["entry"]
-    picture = post(os.environ["DISCORD_WEBHOOK_URL"], candidates[0])
+    sent = post(os.environ["DISCORD_WEBHOOK_URL"], candidates[0])
     state["last_posted_at"] = now.isoformat()
     state["posted"] = (state["posted"] + [{"url": entry.link, "title": clean(entry.title), "source": source,
-                                           "image": picture, "posted_at": now.isoformat()}])[-500:]
+                                           **sent, "posted_at": now.isoformat()}])[-500:]
     STATE_FILE.write_text(json.dumps(state, indent=2) + "\n")
     print(f"Posted: [{source}] {clean(entry.title)}")
 
