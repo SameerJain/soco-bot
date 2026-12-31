@@ -8,7 +8,7 @@ It belongs to the Society and Computing Club at the University at Buffalo. Every
 
 ## How it picks a story
 1. If the club added a story to its website, that one goes first.
-2. Otherwise it reads the news feeds listed in `settings.py` and keeps stories from the last week that are about both technology and society.
+2. Otherwise it reads the news feeds listed in `settings.py` and keeps stories from the last week that are about both technology and society. Outlets that only cover that anyway skip the check.
 3. It scores each one by outlet, topic and age. Outlets it used in its last two posts score lower.
 4. The top 25 get a boost if people are discussing them on Hacker News or other outlets are covering them too.
 5. It never posts the same story twice, even from a different outlet.
