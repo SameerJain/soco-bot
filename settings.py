@@ -15,13 +15,10 @@ SOURCES = [
     ("404 Media",             "https://www.404media.co/rss/",                           1.2, False),
     ("The Conversation",      "https://theconversation.com/us/technology/articles.atom", 1.1, True),
     ("Ars Technica",          "https://feeds.arstechnica.com/arstechnica/tech-policy",  1.1, True),
-    ("Wired",                 "https://www.wired.com/feed/category/ideas/latest/rss",   1.1, False),
     ("Wired",                 "https://www.wired.com/feed/category/politics/latest/rss", 1.1, False),
     ("The Verge",             "https://www.theverge.com/rss/policy/index.xml",          1.0, True),
     ("The Guardian",          "https://www.theguardian.com/technology/rss",             1.0, False),
     ("NPR",                   "https://feeds.npr.org/1019/rss.xml",                     1.0, False),
-    ("Communications of the ACM", "https://cacm.acm.org/feed/",                         1.0, False),
-    ("Columbia Journalism Review", "https://www.cjr.org/feed",                          0.9, False),
 ]
 
 # Keyword patterns. A story is on-topic when it mentions both TECH and SOCIETY words.

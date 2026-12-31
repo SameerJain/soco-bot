@@ -2,6 +2,17 @@
 
 Posts one news story about society and computing to Discord every 2 days. It runs free on GitHub Actions.
 
+It belongs to the Society and Computing Club at the University at Buffalo. Every story it posts also shows up on [the club's website](https://ubsoco.com/news.html):
+
+![The Tech News page, led by a story SoCo Bot posted](docs/news.jpg)
+
+## How it picks a story
+1. If the club added a story to its website, that one goes first.
+2. Otherwise it reads the news feeds listed in `settings.py` and keeps stories from the last week that are about both technology and society.
+3. It scores each one by outlet, topic and age. Outlets it used in its last two posts score lower.
+4. The top 25 get a boost if people are discussing them on Hacker News or other outlets are covering them too.
+5. It never posts the same story twice, even from a different outlet.
+
 ## Setup
 Go to *Actions → SoCo Bot → Run workflow* and pick a mode:
    - `dry-run`: show the top picks without posting
